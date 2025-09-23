@@ -24,6 +24,7 @@ This portfolio highlights my expertise in software development and design, provi
 
 ### 1. Clone the Repository  
 git clone https://github.com/your-username/portfolio.git
+
 cd portfolio
 
 2. Install Dependencies
